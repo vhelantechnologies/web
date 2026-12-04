@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2E7BFF"/>
+      <stop offset="1" stop-color="#0B2E8C"/>
+    </linearGradient>
+    <linearGradient id="hl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7FD8FF"/>
+      <stop offset="1" stop-color="#00A2F0"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="240" cy="318" rx="170" ry="14" fill="#0B2266" opacity=".18"/>
+  <path d="M120 70 H360 C420 70 452 120 466 190 C480 262 456 300 418 300 C386 300 368 270 344 244 H136 C112 270 94 300 62 300 C24 300 0 262 14 190 C28 120 60 70 120 70 Z" fill="url(#b)"/>
+  <path d="M120 78 H360 C410 78 438 116 452 168 C380 120 100 120 28 168 C42 116 70 78 120 78 Z" fill="url(#hl)"/>
+  <g fill="#0A1F5C" opacity=".55">
+    <rect x="96" y="132" width="26" height="78" rx="6"/>
+    <rect x="70" y="158" width="78" height="26" rx="6"/>
+  </g>
+  <g fill="#ffffff">
+    <rect x="98" y="128" width="22" height="74" rx="5"/>
+    <rect x="72" y="154" width="74" height="22" rx="5"/>
+  </g>
+  <circle cx="356" cy="140" r="17" fill="url(#btn)"/>
+  <circle cx="390" cy="172" r="17" fill="url(#btn)"/>
+  <circle cx="322" cy="172" r="17" fill="url(#btn)"/>
+  <circle cx="356" cy="204" r="17" fill="url(#btn)"/>
+  <circle cx="190" cy="222" r="26" fill="#0A1F5C"/>
+  <circle cx="190" cy="222" r="17" fill="#ffffff" opacity=".9"/>
+  <circle cx="290" cy="222" r="26" fill="#0A1F5C"/>
+  <circle cx="290" cy="222" r="17" fill="#ffffff" opacity=".9"/>
+  <rect x="210" y="140" width="24" height="10" rx="5" fill="#ffffff" opacity=".8"/>
+  <rect x="246" y="140" width="24" height="10" rx="5" fill="#ffffff" opacity=".8"/>
+  <path d="M224 104 L240 88 L256 104 L240 120 Z" fill="#00B2FF"/>
+  <g fill="#00B2FF">
+    <rect x="60" y="22" width="18" height="18" rx="4" transform="rotate(20 69 31)"/>
+    <circle cx="420" cy="34" r="9"/>
+    <path d="M440 92 l10 -18 l10 18 z" opacity=".8"/>
+  </g>
+</svg>

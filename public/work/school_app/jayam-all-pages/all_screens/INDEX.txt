@@ -1,0 +1,9 @@
+all_screens/web/coordinator 8
+all_screens/web/finance 21
+all_screens/web/management 55
+all_screens/web/principal 15
+all_screens/mobile/management_on_mobile 1
+all_screens/mobile/multi_role_sundaram 1
+all_screens/mobile/parent 28
+all_screens/mobile/parent_m_sharma 1
+all_screens/mobile/teacher 26
