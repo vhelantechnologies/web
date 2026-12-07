@@ -31,9 +31,9 @@ export const SLIDES = [
   {
     id: 'overview',
     label: 'Overview',
-    kicker: 'Software development company · Clients worldwide',
+    kicker: 'Software development company in Pollachi, Tamil Nadu',
     title: 'Websites, apps and business software that work the way you do.',
-    sub: 'Websites, mobile apps, custom software, AI solutions, IoT devices and games for businesses in India and around the world. Built to a high standard, at a fraction of what most agencies charge.',
+    sub: 'Based in Pollachi, Tamil Nadu, we build websites, mobile apps, custom software, AI solutions, IoT devices and games for businesses in India and worldwide. Built to a high standard, at a fraction of what most agencies charge.',
     primary: { label: 'Discuss your project', href: '#contact' },
     secondary: { label: 'See our services', href: '#services' },
     art: ['img/hero-overview.webp'],
